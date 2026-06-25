@@ -1,0 +1,48 @@
+POLITIKALAR: EKLEME,SİLME,GORUNTULEME,GUNCELLEME
+
+likes:
+
+ekleme politikası ,okuma politikası:
+
+sadece login olmuş kullanıcılar 
+
+messages:
+
+ekleme politikası ,okuma politikası:
+
+sadece login olmuş kullanıcılar 
+
+matches:
+
+ekleme politikası ve okuma politikası :
+
+login olmuş kullancılar
+
+ 
+conversations:
+
+görme ve ekleme
+
+sadece matchler
+
+uSERS
+
+EKLEME:
+
+ANON
+
+Goruntuleme 
+
+auth.
+
+
+
+USERS display_name,image,bio,interests,user_id,password,blocked:[],matches:[]
+
+LİKES: id,liker_id,liked_id
+
+CONVERSATIONS: conversation_id,Messages 
+
+MESSAGES: message_id, receiver_id,sender_id,content
+
+MATCHES: match_id,users_id:[auth_uid()],

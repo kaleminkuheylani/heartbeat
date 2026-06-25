@@ -1,0 +1,17 @@
+Dosya amaçları/kazanımları:
+
+YZ etkili kullanmayı bilir.
+
+DB tasarımı yapar.
+
+Auth işlemlerini anlar yapar.
+
+SQL kodlarını anlar.
+
+React kodlarını anlar.
+
+Startup kurma konusunda materyalizmi anlar.
+
+Proje yapılandırması/sistem kurma hakkında bilgi sahibidir.
+
+
